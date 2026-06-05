@@ -1,0 +1,23 @@
+node_modules/
+dist/
+build/
+*.log
+*.env
+.DS_Store
+# Ignore local environment files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+# Ignore IDE/editor specific files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+# Ignore OS generated files
+Thumbs.db
+Desktop.ini
+# Ignore coverage reports
+coverage/
